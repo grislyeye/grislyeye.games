@@ -6,6 +6,7 @@ date: 2026-12-08
 layout: layouts/review.njk
 image: /blog/curseborne/cover.png
 rating: 3
+source: https://www.curseborne.com/
 ---
 
 > Curseborne is a game about being unapologetic monsters in a world where being monstrous is the least of your worries.
@@ -83,7 +84,7 @@ what is missing is what? what does this mean? there is no support for a world cr
 
 > [!Note]
 >
-> It is worth noting that the _Curseborne_ core book only covers the lower power tier of play. The forthcoming _Covenants_ source book will cover higher tiers of play and delve into the conspiracies of the world of _Curseborne._
+> It is worth noting that the _Curseborne_ core book only covers the lower power tier of play until The forthcoming _Covenants_ sourcebook will introduce larger "Conspiracies" splats which might cover what's missing in this section, so I don't want to gainsay Accursed culture without knowing more.
 
 [Wainscot Society - TV Tropes](https://tvtropes.org/pmwiki/pmwiki.php/Main/WainscotSociety)
 
