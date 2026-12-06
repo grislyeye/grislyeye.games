@@ -13,36 +13,36 @@ source: https://www.curseborne.com/
 >
 > - _Curseborne_, 2025
 
-[Curseborne](https://www.curseborne.com/) (_Onyx Path Publishing's_ new urban fantasy TTRPG) has brought me to a crisis. I'm asking myself questions I don't really want the answers to. Like, have I become everything I hate? Am I an awful grognard? Am I _uncool_?
+_Onyx Path Publishing's_ much anticipated new urban fantasy TTRPG is out, and it's brought me to a crisis. I'm asking myself questions I don't really want the answers to. Like, have I become everything I hate? Am I an awful grognard? Am I _uncool_?
 
 No, that can't be right. It must be those kids at _Onyx Path Publishing_ who are wrong. Although, now I think about it, surely many of the people working the levers at Onyx are in my age cohort? What is Onyx but an act of nostalgia itself? Its original purpose to resurrect game lines that died with the original _White Wolf_. And who would be republishing those original games? Why, the very same sort of Gen Xers I was playing with in the 90s.
 
 > [!NOTE]
 >
-> I'm using the terms urban fantasy and urban horror interchangeably. _Curseborne_ describes itself as urban fantasy, but that really does justice to the genre. For reference, _Vampire: the Masquerade_ seems to be described as urban horror or fantasy equally often.
+> I'm using the terms urban fantasy and urban horror interchangeably. _Curseborne_ describes itself as urban fantasy but, for reference, _Vampire: the Masquerade_ is described as urban fantasy equally often.
 
-Why has _Curseborne_ brought me to this crisis? Well, let me first explain what _Curseborne_ and _Onyx Path Publishing_ are. Onyx was set up to continue publishing books for the various _World of Darkness_ game lines after _White Wolf_ ceased publishing. In particular, Onyx licensed the _World of Darkness_ games from the rights holders, _Paradox_. However, Onyx lost the licenses when _Paradox_ started publishing new WoD material. This leaves Onyx without an intellectual property for their specialist genre, urban fantasy. In other words, _Curseborne_ is an attempt to replace _Paradox's_ IP with an original setting of their own.
+Why has [Curseborne](https://www.curseborne.com/) (2025) brought me to this crisis? Well, let me first explain what _Curseborne_ and _Onyx Path Publishing_ are. Onyx itself was set up to continue publishing books for the various _World of Darkness_ (WoD) game lines after _White Wolf_ ceased publishing in 2012. In particular, Onyx licensed the original _World of Darkness_ (oWoD) games from the rights holders, _Paradox_. However, Onyx lost the licences when _Paradox_ started publishing new WoD material. This leaves Onyx without an intellectual property for their specialist genre, urban fantasy. In other words, _Curseborne_ is an attempt to replace _Paradox's_ IP with an original setting of their own.
 
-Which is why _Curseborne_ fills me with apprehension: it is game haunted, if you will, by _Vampire: the Masquerade_, _Mage: the Ascension_ and others. It is, essentially, a product of pure nostalgia. A game written with the dubious premise "like the World of Darkness but different." Not that it's an unreasonable objective, but it comes from a place of practicality rather than creativity. _Curseborne_ doesn't start with a need and follow through with a game. It starts with a game in the hope it will become a need. I don't think it's cynical, but maybe it's not entirely authentic either.
+Which is why _Curseborne_ fills me with apprehension: it is game haunted, if you will, by _Vampire: the Masquerade_, _Mage: the Ascension_ and others. It is, essentially, a product of pure nostalgia. A game written with the dubious premise "like the World of Darkness but different." Not that it's an unreasonable objective, but it comes from a place of practicality rather than creativity. _Curseborne_ doesn't start with a need and follow through with a game. It starts with a game in the hope it will become a want. I don't think it's cynical, but maybe it's not entirely authentic either.
 
-Of course, authenticity itself is subjective, and we should always be open to new games which is why I hold out hope. But can Onyx thread the needle here? Can they create something original? Something compelling for old WoD fans and new players. The comparison to the OWoD might seem unfair to Onyx but I still believe better things are possible. I believe that, if Onyx look hard at what made the OWoD work, they could create a new urban setting just as good, if not better.
+Of course, authenticity is subjective. We should always be open to new games which is why I hold out hope. Can Onyx thread the needle here? Can they create something original? Something compelling for old WoD fans and new players. The comparison to the oWoD might seem unfair to Onyx, but I still believe better things are possible. I believe that, if Onyx looked hard at what made the oWoD work, they could create something just as great.
 
-However, I have some reservations with _Onyx Path Publishing_ themselves. Their core audience seems to consist mostly of hardcore WoD fans who are willing to fork out cash on Kickstarters and expensive print-on-demand editions. (No shade here, I'm one of them.) This leads to derivative and lengthy works filled with tedious lore that lacked much of the pathos and inventiveness of the original games, published to feed an insatiable hunger for nostalgic content regardless of quality. Many of these works are impenetrable, obscure and, well, a bit crusty.
+However, I have some reservations with _Onyx Path Publishing_ themselves. Their core audience seems to consist mostly of hardcore WoD fans who are willing to fork out cash on Kickstarters and expensive print-on-demand editions. (No shade here, I'm one of them.) This leads to derivative and lengthy works filled with tedious lore that lacks much of the pathos and inventiveness of the original games, published to feed an insatiable hunger for nostalgic content regardless of quality. Many of these works are impenetrable, obscure and, well, a bit crusty.
 
 > [!NOTE]
 > ![Illustration of a vampire by Josh Timbrook](josh-timbrook.jpg)
 >
-> It's not controversial to say that the iconic art of Josh Timbrook was at the heart of what made the _World of Darkness_ so appealing. His fashion-conscious illustrations oozed sex appeal, and set the bar (or should have) for all art in urban horror games. I'm not sure _Curseborne_ lives up to his example.
+> It's not controversial to say that the iconic art of Josh Timbrook was at the heart of what made the _World of Darkness_ so appealing. His fashion-conscious illustrations oozed fascination, and set the bar (or should have) for all art in urban horror games. I'm not sure _Curseborne_ lives up to his example.
 
-And that's bad news because 90s _White Wolf's_ real product was cool. The designers and illustrators always seemed to be people hipper than you and, whether or not that was actually true, that's what brought new players into the games. Urban fantasy must be, if it is anything, stylish and desirable and _new_, and if it isn't, well, what are you doing?
+And that's bad news because 90s _White Wolf's_ real product was cool. The designers and illustrators always seemed to be darker and hipper than you and, whether or not that was actually true, that's what brought new players into the games. Urban fantasy must be, if it is anything, stylish and desirable and _new_, and if it isn't, well, what are you doing?
 
 So, can _Curseborne_ be stylish and desirable and _new_?
 
-It's a question that fills me with existential dread because the lingering subtext here, the awful suspicion: can anyone my age create something stylish and desirable and new? Because this isn't just a review of _Curseborne_, it's a personal retrospective. Was the _World of Darkness_ cool? Have I been captured by nostalgia? Can I fairly judge _Curseborne_ on its own merits, or will it forever linger in the shadow of the _World of Darkness_?
+It's a question that fills me with existential dread because the lingering subtext here, the awful suspicion: can anyone my age create something stylish and desirable and new? Because this isn't just a review of _Curseborne_, it's a personal retrospective. Was the _World of Darkness_ cool? Have I been captured by nostalgia? Can I fairly judge _Curseborne_ on its own merits or will it forever linger in the shadow of the _World of Darkness_?
 
 ## What is it about?
 
-Before I get into the meat of the review, I just want to address the game's confusing premise. _Curseborne_ makes a lot about the fact it is "hopepunk" and not "gothic punk," like those dated _World of Darkness_ games. Yet, I struggle to find anything hopeful about the setting. The lineages are all doomed in one way or another, the families are toxic and cruel and the setting doesn't really have any space for change or improvement. Where is the hope? Or, indeed, the punk.
+Before I get into the meat of the review, I just want to address the game's confusing premise. _Curseborne_ makes a lot about the fact it is "hopepunk" as opposed to the "gothic punk" aesthetic of the oWoD. Yet, I struggle to find anything hopeful about the setting. The lineages are all doomed in one way or another, the families are toxic and cruel and the setting doesn't really have any space for change or improvement. Where exactly is the hope?
 
 I've also been told that the PC party are supposed to be a sort of "found family" but, again, I can't see anything in the text that supports that claim[citation].
 
@@ -142,11 +142,11 @@ What's more, Accursed can also have other powers called Edges.
 >
 > Looking for more information on adversaries, I picked up the _Curseborne Tasty Bit Omnibus_ (terrible name) for some insight. It's a collected volume of enemies that was published in the lead up to the release of _Curseborne_. Antagonists here seemed to include very few venators, and focused on more supernatural threats like corrupted Accursed, phantasms and Fae servants.
 
-Well, maybe not always.
+The Accursed are "bettering their lives, improving the lot of those around them, and expanding their power".
 
 The _World of Darkness_ has some of the greatest villains in tabletop roleplaying. The Wyrm, the Technocracy, Oblivion and Banality. All horrifying in their own way, and they're not just iconic. They define the setting and themes as much as the splats do. What are the Garou without their war against the embodiment of ecological corruption?
 
-Yet, in the 30 years since the OWoD, trends have moved away from monolithic settings. The chief complaint against the WoD was always the dreaded metaplot, a vast body of lore shaped by the monolithic entities in the setting: the Carmarilla, the Traditions, etc. It made it almost impossible for casual players to dip into the various game lines, and so White Wolf moved away from metaplot in subsequent game lines, such as _Vampire: the Requiem_.
+Yet, in the 30 years since the oWoD trends have moved away from monolithic settings. The chief complaint against the WoD was always the dreaded metaplot, a vast body of lore shaped by the monolithic entities in the setting: the Camarilla, the Traditions, etc. It made it almost impossible for casual players to dip into the various game lines, and so White Wolf moved away from metaplot in subsequent game lines, such as _Vampire: the Requiem_.
 
 **Chapter 6: Adversaries.** Second only to the splats chapter, the adversaries define urban fantasy games.
 
