@@ -20,6 +20,8 @@ import parseChat from "./_lib/chat.js";
 import pluginImages from "./eleventy.config.images.js";
 import metadata from "./_data/metadata.js";
 
+const ENVIRONMENT = process.env.BUILD_ENVIRONMENT;
+
 export default async (eleventyConfig) => {
   eleventyConfig.amendLibrary("md", (mdLib) => {
     mdLib.use(markdownItAnchor, {
@@ -54,10 +56,12 @@ export default async (eleventyConfig) => {
       });
     })
     .on("eleventy.after", async () => {
-      await exec("npm run test:lint", (error, stdout, stderr) => {
-        console.log(stdout);
-        console.error(stderr);
-      });
+      if (ENVIRONMENT === "development") {
+        await exec("npm run test:lint:quick", (error, stdout, stderr) => {
+          console.log(stdout);
+          console.error(stderr);
+        });
+      }
     });
 
   eleventyConfig.on("afterBuild", () => {
