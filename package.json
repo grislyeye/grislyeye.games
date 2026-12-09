@@ -56,6 +56,7 @@
     "test": "npm run test:lint && npm run test:links",
     "test:pr": "npm run test:lint && npm run test:links:soft",
     "test:lint": "prettier . --check && eslint --ext .js . && stylelint public/css/*.css",
+    "test:lint:quick": "prettier --cache . --check && eslint --cache --ext .js . && stylelint --cache public/css/*.css",
     "test:lint:fix": "prettier . --write",
     "test:links": "npx linkinator ./_site --retry --concurrency 1 --recurse --check-css --check-fragments --verbosity error --skip '(.*\\.reddit\\.com)'",
     "test:links:soft": "npx linkinator ./_site --status-code '404:warn' --retry --concurrency 1 --recurse --check-css --check-fragments --verbosity error --skip '(.*\\.reddit\\.com)'",
