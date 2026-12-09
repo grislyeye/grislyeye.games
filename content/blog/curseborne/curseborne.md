@@ -21,7 +21,7 @@ No, that can't be right. It must be those kids at _Onyx Path Publishing_ who are
 >
 > I'm using the terms urban fantasy and urban horror interchangeably. _Curseborne_ describes itself as urban fantasy but, for reference, _Vampire: the Masquerade_ is described as urban fantasy equally often.
 
-Why has [Curseborne](https://www.curseborne.com/) (2025) brought me to this crisis? Well, let me first explain what _Curseborne_ and _Onyx Path Publishing_ are. Onyx itself was set up to continue publishing books for the various _World of Darkness_ (WoD) game lines after _White Wolf_ ceased publishing in 2012. In particular, Onyx licensed the original _World of Darkness_ (oWoD) games from the rights holders, _Paradox_. However, Onyx lost the licences when _Paradox_ started publishing new WoD material. This leaves Onyx without an intellectual property for their specialist genre, urban fantasy. In other words, _Curseborne_ is an attempt to replace _Paradox's_ IP with an original setting of their own.
+Why has [Curseborne](https://www.curseborne.com/) (2025) brought me to this crisis? Well, let me first explain what _Curseborne_ and _Onyx Path Publishing_ are. Onyx itself was set up to continue publishing books for the various _World of Darkness_ (WoD) game lines after _White Wolf_ closed in 2012. In particular, Onyx licensed the original _World of Darkness_ (oWoD) games from the rights holders, _Paradox_. However, Onyx lost the licences when _Paradox_ started publishing new WoD material. This leaves Onyx without an intellectual property for their specialist genre, urban fantasy. In other words, _Curseborne_ is an attempt to replace _Paradox's_ IP with an original setting of their own.
 
 Which is why _Curseborne_ fills me with apprehension: it is game haunted, if you will, by _Vampire: the Masquerade_, _Mage: the Ascension_ and others. It is, essentially, a product of pure nostalgia. A game written with the dubious premise "like the World of Darkness but different." Not that it's an unreasonable objective, but it comes from a place of practicality rather than creativity. _Curseborne_ doesn't start with a need and follow through with a game. It starts with a game in the hope it will become a want. I don't think it's cynical, but maybe it's not entirely authentic either.
 
@@ -52,11 +52,11 @@ Where to begin? The _Curseborne_ core rulebook is about 400 pages with an attrac
 
 So, I've thought long and hard about it and arrived at five pillars that I believe made the _World of Darkness_ (that is, the setting itself) great. They are as follows:
 
-1. The protagonists are monsters
-2. The world is darker
-3. Secret societies lurk everywhere
-4. Good splats
-5. A secret war rages
+1. The protagonists are monsters.
+2. The world is darker.
+3. The protagonists inhabit a secret world.
+4. Splats.
+5. A secret war rages.
 
 I'll be looking at the fictional and meta aspects of each of these pillars. The fiction adds a degree of consistency and realism that ground the setting, while the meta aspects support the fantasy of playing a monster.
 
