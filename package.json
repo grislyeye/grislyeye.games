@@ -1,6 +1,6 @@
 {
   "name": "grislyeye.games",
-  "version": "3.38.2",
+  "version": "3.39.0",
   "type": "module",
   "author": {
     "name": "Ric Wood",
@@ -18,13 +18,16 @@
     "vellum-random-table": "^1.2.1"
   },
   "devDependencies": {
-    "@11ty/eleventy-plugin-bundle": "^3.0.7",
     "@11ty/eleventy": "^3.1.8",
     "@11ty/eleventy-fetch": "^6.0.1",
     "@11ty/eleventy-img": "^7.1.1",
+    "@11ty/eleventy-plugin-bundle": "^3.0.7",
     "@11ty/eleventy-plugin-rss": "^3.1.0",
+    "@11ty/webc": "^0.11.4",
     "@eslint/eslintrc": "^3.3.7",
     "@eslint/js": "^10.0.1",
+    "@fsegurai/marked-extended-alert": "^18.3.2",
+    "@fsegurai/marked-extended-tables": "^18.3.2",
     "@lit-labs/eleventy-plugin-lit": "^1.0.6",
     "@mdit/plugin-alert": "^2.2.0",
     "@quasibit/eleventy-plugin-sitemap": "^2.2.0",
@@ -39,12 +42,14 @@
     "linkinator": "^8.1.0",
     "luxon": "^3.7.2",
     "markdown-it-anchor": "^10.1.0",
+    "marked-gfm-heading-id": "^4.1.5",
     "papaparse": "^5.7.1",
     "plop": "^4.0.5",
     "prettier": "3.10.2",
     "rimraf": "^6.1.4",
     "stylelint": "^18.2.0",
-    "stylelint-config-standard": "^41.1.0"
+    "stylelint-config-standard": "^41.1.0",
+    "yaml": "^2.9.1"
   },
   "scripts": {
     "build": "npx @11ty/eleventy",

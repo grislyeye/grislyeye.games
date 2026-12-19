@@ -1,0 +1,22 @@
+<style webc:scoped>
+  h1 {
+    font-size: small;
+  }
+</style>
+
+<script type="module" src="/vendor/vellum-monster/dist/vellum-monster.js"></script>
+
+<vellum-stat-block
+  class="trope"
+  :name="title"
+>
+
+  <p @text="description"></p>
+
+  <div webc:if="kits"></div>
+    <vellum-stat-block-section name="Theme Kits">
+      <p webc:for="kit of [1, 2, 3]" @text="kit"></p>
+      <p>Choose one:</p>
+    </vellum-stat-block-section>
+  </div>
+</vellum-stat-block>

@@ -4,7 +4,6 @@ date: 2019-02-12
 tags: posts
 layout: layouts/post.njk
 image: /blog/player-inspiration/the-star.jpg
-permalink: "{% backwardSupportPermalinkStem page %}.html"
 ---
 
 <div id="inspiration-illustration" class="illustration">

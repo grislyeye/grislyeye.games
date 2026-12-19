@@ -1,4 +1,4 @@
-vellum-monster {
+vellum-monster, vellum-stat-block {
   font-family: Alegreya, serif;
   font-size: 11pt;
   color: white;
@@ -21,8 +21,8 @@ vellum-monster {
   --stat-block-border-color: white;
 }
 
-vellum-monster h1,
-vellum-monster h2 {
+vellum-monster h1, vellum-stat-block h1,
+vellum-monster h2, vellum-stat-block h2 {
   text-align: left;
   font-variant: small-caps;
   text-transform: none;

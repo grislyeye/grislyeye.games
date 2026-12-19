@@ -1,8 +1,11 @@
 import { DateTime } from "luxon";
 import esbuild from "esbuild";
 
-import markdownItAnchor from "markdown-it-anchor";
-import { alert } from "@mdit/plugin-alert";
+import { marked } from "marked";
+import markedExtendedAlert from "@fsegurai/marked-extended-alert";
+import { gfmHeadingId } from "marked-gfm-heading-id";
+import markedWebcCodeBlock from "./_lib/webc-code-block-marked.js";
+
 import pluginRss from "@11ty/eleventy-plugin-rss";
 import pluginBundle from "@11ty/eleventy-plugin-bundle";
 import { EleventyHtmlBasePlugin } from "@11ty/eleventy";
@@ -23,18 +26,12 @@ import metadata from "./_data/metadata.js";
 const ENVIRONMENT = process.env.BUILD_ENVIRONMENT;
 
 export default async (eleventyConfig) => {
-  eleventyConfig.amendLibrary("md", (mdLib) => {
-    mdLib.use(markdownItAnchor, {
-      permalink: markdownItAnchor.permalink.headerLink(),
-      level: [1, 2, 3, 4],
-      slugify: eleventyConfig.getFilter("slugify")
-    });
+  marked.use(markedExtendedAlert({ template: `<aside>{content}</aside>` }));
+  marked.use(gfmHeadingId());
+  marked.use(markedWebcCodeBlock());
 
-    mdLib.use(alert, {
-      titleRenderer: () => "",
-      openRenderer: () => "<aside>",
-      closeRenderer: () => "</aside>"
-    });
+  eleventyConfig.addExtension("md", {
+    compile: (inputContent) => () => marked.parse(inputContent)
   });
 
   eleventyConfig.addPassthroughCopy({
@@ -73,6 +70,7 @@ export default async (eleventyConfig) => {
   });
 
   eleventyConfig.addWatchTarget("_components/**/*.js");
+  eleventyConfig.addWatchTarget("_components/**/*.webc");
 
   // App plugins
   eleventyConfig.addPlugin(pluginImages);
