@@ -27,7 +27,6 @@
     "@eslint/eslintrc": "^3.3.7",
     "@eslint/js": "^10.0.1",
     "@fsegurai/marked-extended-alert": "^18.3.2",
-    "@fsegurai/marked-extended-tables": "^18.3.2",
     "@lit-labs/eleventy-plugin-lit": "^1.0.6",
     "@mdit/plugin-alert": "^2.2.0",
     "@quasibit/eleventy-plugin-sitemap": "^2.2.0",
