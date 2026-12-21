@@ -8,7 +8,7 @@ layout: layouts/post.njk
 
 ```litm-trope
 title: Wretched Beggar
-description: A foul creature.
+content: A foul creature.
 core:
   - Geezer (Circumstance see below)
   - Outcast (Circumstance CBI page 93)

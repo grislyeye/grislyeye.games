@@ -5,7 +5,7 @@
   :name="title"
 >
 
-  <p @text="description"></p>
+  <p @text="content"></p>
 
   <vellum-stat-block-section name="Theme Kits">
     <ul>
