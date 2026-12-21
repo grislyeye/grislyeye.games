@@ -1,7 +1,3 @@
-<script webc:setup>
-  console.log($data)
-</script>
-
 <script type="module" src="/vendor/vellum-monster/dist/vellum-monster.js"></script>
 
 <vellum-stat-block
