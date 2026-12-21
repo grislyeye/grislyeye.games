@@ -1,7 +1,7 @@
 <script type="module" src="/vendor/vellum-monster/dist/vellum-monster.js"></script>
 
 <vellum-stat-block
-  class="trope"
+  class="trope stat-block"
   :name="title"
 >
 
@@ -17,6 +17,8 @@
     <ul>
       <li webc:for="kit of optional.split(',')" @text="kit"></li>
     </ul>
+
+    <p>Backpack: <span @text="backpack"></span></p>
   </vellum-stat-block-section>
 
 </vellum-stat-block>

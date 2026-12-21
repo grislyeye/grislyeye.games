@@ -6,6 +6,8 @@ date: 2026-12-18
 layout: layouts/post.njk
 ---
 
+## Tropes
+
 ```litm-trope
 title: Wretched Beggar
 content: A foul creature.
@@ -17,4 +19,8 @@ optional:
   - Banished and Unburdened (Past HRI page 120)
   - Forged in War (Past CBI page 97)
   - Keen Eyes (Trait HRI page 125)
+backpack:
+  - black penny, empty cup, sad story
 ```
+
+## Theme Kits
