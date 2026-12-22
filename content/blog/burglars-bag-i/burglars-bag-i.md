@@ -6,6 +6,8 @@ date: 2026-12-18
 layout: layouts/post.njk
 ---
 
+I'm working on a new project, tentatively titled [The Burglar's Bag](/products/burglas-bag).
+
 ## Tropes
 
 ```litm-trope
