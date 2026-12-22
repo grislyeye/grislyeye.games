@@ -6,7 +6,7 @@ date: 2026-12-18
 layout: layouts/post.njk
 ---
 
-I'm working on a new project, tentatively titled [The Burglar's Bag](/products/burglas-bag). This is an attempt to add support for grubby fantasy in _Legend in the Mist_.
+I'm working on a new project, tentatively titled [The Burglar's Bag](/products/burglars-bag). This is an attempt to add support for grubby fantasy in _Legend in the Mist_.
 
 ## Tropes
 
