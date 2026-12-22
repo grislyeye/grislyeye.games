@@ -1,30 +1,37 @@
 import YAML from "yaml";
 import { WebC } from "@11ty/webc";
 
-const customElement = /[a-z]+-\S+/g;
+function isCustomElementCodeBlack(token) {
+  return token.type === "code" && token.lang && /[a-z]+-\S+/g.test(token.lang);
+}
 
-export default function extension() {
+const webc = new WebC();
+
+export default function extension(config) {
+  config(webc);
+
   return {
     async: true,
     async walkTokens(token) {
-      if (
-        token.type !== "code" ||
-        !token.lang ||
-        !customElement.test(token.lang)
-      )
-        return;
+      if (!isCustomElementCodeBlack(token)) return;
 
       const yaml = YAML.parse(token.text);
       const attributes = Object.keys(yaml)
         .map((key) => `${key}="${yaml[key]}"`)
         .join(" ");
 
-      const webc = new WebC();
-      webc.defineComponents("_components/**/*.webc");
-      webc.setContent(`<${token.lang} ${attributes}></${token.lang}>`);
-      const render = await webc.compile();
+      const component = `<${token.lang} ${attributes}></${token.lang}>`;
+      const html = await compileComponent(component);
+      token.lang = undefined;
       token.type = "html";
-      token.text = render.html;
+      token.text = html;
     }
   };
+}
+
+async function compileComponent(component) {
+  console.log(component);
+  webc.setContent(component);
+  const render = await webc.compile();
+  return render.html;
 }

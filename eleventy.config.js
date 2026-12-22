@@ -28,7 +28,11 @@ const ENVIRONMENT = process.env.BUILD_ENVIRONMENT;
 export default async (eleventyConfig) => {
   marked.use(markedExtendedAlert({ template: `<aside>{content}</aside>` }));
   marked.use(gfmHeadingId());
-  marked.use(markedWebcCodeBlock());
+  marked.use(
+    markedWebcCodeBlock((webc) => {
+      webc.defineComponents("_components/**/*.webc");
+    })
+  );
 
   eleventyConfig.addExtension("md", {
     compile: (inputContent) => () => marked.parse(inputContent)
