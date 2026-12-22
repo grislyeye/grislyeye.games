@@ -17,18 +17,21 @@
 
   <p @text="content"></p>
 
-  <vellum-stat-block-section name="Theme Kits">
-    <ul>
+  <vellum-stat-block-section name="Theme Kits" webc:if="core && optional">
+
+    <ul webc:if="core">
       <li webc:for="kit of core.split(',')" @text="kit"></li>
     </ul>
 
-    <p>Choose one:</p>
+    <section webc:if="optional">
+      <p>Choose one:</p>
 
-    <ul>
-      <li webc:for="kit of optional.split(',')" @text="kit"></li>
-    </ul>
+      <ul>
+        <li webc:for="kit of optional.split(',')" @text="kit"></li>
+      </ul>
+    </section>
 
-    <p>Backpack: <span @text="backpack"></span></p>
+    <p webc:if="backpack">Backpack: <span @text="backpack"></span></p>
   </vellum-stat-block-section>
 
 </vellum-stat-block>

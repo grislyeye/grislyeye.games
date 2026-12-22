@@ -26,16 +26,5 @@ backpack:
 ```
 
 ```litm-trope
-title: Not a Wretched Beggar
-content: A foul creature.
-core:
-  - Geezer (Circumstance see below)
-  - Outcast (Circumstance CBI page 93)
-  - Tenacious (Trait HRI page 125)
-optional:
-  - Banished and Unburdened (Past HRI page 120)
-  - Forged in War (Past CBI page 97)
-  - Keen Eyes (Trait HRI page 125)
-backpack:
-  - black penny, empty cup, sad story
+title: Filthy Peasant
 ```
