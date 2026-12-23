@@ -8,5 +8,5 @@ layout: layouts/post.njk
 ---
 
 **Status:** Concept
-
-*The Burglar's Bag* is a collection of grubby themes, kits and other elements for *Legend in the Mist*.
+n
+_The Burglar's Bag_ is a new theme for _Legend in the Mist_ that adds support for grubby fantasy, in the tradition of the British old-school.
