@@ -6,7 +6,7 @@ date: 2026-12-18
 layout: layouts/post.njk
 ---
 
-I'm working on a new project, tentatively titled [The Burglar's Bag](/products/burglars-bag), that adds a new theme for _Legend in the Mist_: [grubby fantasy](/blog/grubby-fantasy).
+I'm working on a new project, tentatively titled [The Burglar's Bag](/products/burglars-bag), that adds a new theme for _Legend in the Mist_: [grubby fantasy](/blog/grubby-fantasy) (and more).
 
 ## Tropes
 

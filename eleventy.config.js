@@ -1,7 +1,7 @@
 import { DateTime } from "luxon";
 import esbuild from "esbuild";
 
-import { marked } from "marked";
+import eleventyMarked from "./_lib/11ty-marked-plugin.js";
 import markedExtendedAlert from "@fsegurai/marked-extended-alert";
 import { gfmHeadingId } from "marked-gfm-heading-id";
 import markedWebcCodeBlock from "./_lib/webc-code-block-marked.js";
@@ -26,18 +26,17 @@ import metadata from "./_data/metadata.js";
 const ENVIRONMENT = process.env.BUILD_ENVIRONMENT;
 
 export default async (eleventyConfig) => {
-  marked.use(markedExtendedAlert({ template: `<aside>{content}</aside>` }));
-  marked.use(gfmHeadingId());
-  marked.use(
-    markedWebcCodeBlock((webc) => {
-      webc.defineComponents("_components/**/*.webc");
+  eleventyConfig.addPlugin(
+    eleventyMarked((marked) => {
+      marked.use(markedExtendedAlert({ template: `<aside>{content}</aside>` }));
+      marked.use(gfmHeadingId());
+      marked.use(
+        markedWebcCodeBlock((webc) => {
+          webc.defineComponents("_components/**/*.webc");
+        })
+      );
     })
   );
-
-  eleventyConfig.addExtension("md", {
-    compile: async (inputContent) => async () =>
-      await marked.parse(inputContent)
-  });
 
   eleventyConfig.addPassthroughCopy({
     "./public/": "/"
