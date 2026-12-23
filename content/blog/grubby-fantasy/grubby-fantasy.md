@@ -2,7 +2,7 @@
 title: The Grubby Fantasy
 tags:
   - posts
-date: 2026-02-01
+date: 2026-12-27
 layout: layouts/post.njk
 ---
 
@@ -10,4 +10,6 @@ layout: layouts/post.njk
 >
 > – **Open Box X-tra’, White Dwarf 87** by the WFRP Design Team, 1987
 
-The term grubby fantasy was coined by the _Warhammer Fantasy Roleplay_ design team in the 1980s, but it never caught on. It describes the sometimes picaresque and somewhat dark world of Warhammer. Since then, the setting has evolved into grimdark but, beneath it all, the grubbiness still lurks.
+The term grubby fantasy was coined by the _Warhammer Fantasy Roleplay_ design team in the 1980s, but it never caught on. It describes the sometimes picaresque and somewhat dark world of Warhammer. Since then, the setting has evolved into grimdark but, beneath it all, the grubbiness still lurks. It's relevant to a distinctly British style of play that I love.
+
+It's not gritty, so much as wretched. It's not dark, so much as farcical. It's low fantasy, but for losers. A type of genre only a gloomy Brit could come up with. You know, grubby.
