@@ -32,6 +32,6 @@ export default function extension(config) {
 async function compileComponent(component) {
   console.log(component);
   webc.setContent(component);
-  const render = await webc.compile();
-  return render.html;
+  const { html } = await webc.compile();
+  return html;
 }
