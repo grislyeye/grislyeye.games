@@ -31,10 +31,26 @@ class MySection extends LitElement {
 
       font-family: var(--subtitle-font-family);
       font-size: 1rem;
-      text-transform: lowercase;
+      color: var(--muted-color);
     }
 
-    @media (width < 970px) {
+    .next {
+      text-align: right;
+      color: var(--muted-color);
+    }
+
+    .next ::slotted(a),
+    .next ::slotted(a:hover),
+    .next ::slotted(a:active),
+    .next ::slotted(a:visited) {
+      color: var(--muted-color);
+    }
+
+    .next ::slotted(a:hover) {
+      color: white;
+    }
+
+    @media (max-width: 970px) {
       :host {
         margin-left: 0;
       }
@@ -65,6 +81,9 @@ class MySection extends LitElement {
           <slot></slot>
         </div>
       </section>
+      <div class="next">
+        <slot name="next"></slot>
+      </div>
     `;
   }
 }

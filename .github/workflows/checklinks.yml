@@ -1,21 +1,26 @@
 name: Check Links
 
 on:
-  push:
-    branches:
-      - "main"
+  pull_request:
 
 jobs:
-  build:
+  check-links:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v4
-      - name: Use Node.js 24.x
-        uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+
+      - name: Get changed files
+        id: changed-files
+        uses: tj-actions/changed-files@v47.0.6
         with:
-          node-version: 24.x
-          cache: "npm"
-      - run: npm ci
-      - run: npm run build
-      - run: npm run test:links
+          files: |
+            **/*.{html,md,css,njk,hbs}
+
+      - name: Check links for changed files
+        id: check-links-changed-files
+        if: join(steps.changed-files.outputs.all_changed_files, '') != ''
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --root-dir "$(pwd)/content" --verbose --no-progress --exclude-loopback --accept 200,201,202,203,204,403  --include-fragments ${{ join(steps.changed-files.outputs.all_changed_files, ' ') }}
+          failIfEmpty: false

@@ -8,9 +8,16 @@ layout: layouts/base.njk
     </div>
 
     <aside>
-      {% if image %}
-        <img src="{% rawImageUrl page, image, 300 %}" title=" {{ title }}" alt="Cover of {{ title }}">
+      {% if source %}
+        <a href="{{ source }}" title="{{ title }}">
       {% endif %}
+      {% if image %}
+        <img src="{% rawImageUrl page, image, 300 %}" title="{{ title }}" alt="Cover of {{ title }}">
+      {% endif %}
+      {% if source %}
+        </a>
+      {% endif %}
+
       <strong>Rating:</strong> {% for i in range(0, rating) -%}⭐️{%- endfor %}
 
     </aside>

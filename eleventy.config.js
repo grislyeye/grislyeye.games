@@ -2,22 +2,25 @@ import { DateTime } from "luxon";
 import esbuild from "esbuild";
 
 import markdownItAnchor from "markdown-it-anchor";
+import { alert } from "@mdit/plugin-alert";
 import pluginRss from "@11ty/eleventy-plugin-rss";
 import pluginBundle from "@11ty/eleventy-plugin-bundle";
 import { EleventyHtmlBasePlugin } from "@11ty/eleventy";
 
 import pluginSitemap from "@quasibit/eleventy-plugin-sitemap";
 import pluginLit from "@lit-labs/eleventy-plugin-lit";
-import pluginFavicons from "eleventy-plugin-gen-favicons";
 import pluginSEO from "eleventy-plugin-seo";
 import pluginGoogleFonts from "eleventy-google-fonts";
 
 import path from "path";
+import { exec } from "node:child_process";
 
 import parseChat from "./_lib/chat.js";
 
 import pluginImages from "./eleventy.config.images.js";
 import metadata from "./_data/metadata.js";
+
+const ENVIRONMENT = process.env.BUILD_ENVIRONMENT;
 
 export default async (eleventyConfig) => {
   eleventyConfig.amendLibrary("md", (mdLib) => {
@@ -26,40 +29,40 @@ export default async (eleventyConfig) => {
       level: [1, 2, 3, 4],
       slugify: eleventyConfig.getFilter("slugify")
     });
+
+    mdLib.use(alert, {
+      titleRenderer: () => "",
+      openRenderer: () => "<aside>",
+      closeRenderer: () => "</aside>"
+    });
   });
 
   eleventyConfig.addPassthroughCopy({
     "./public/": "/"
   });
 
-  eleventyConfig.addWatchTarget("content/**/*.{svg,webp,png,jpeg}");
+  eleventyConfig.addWatchTarget("content/**/*.{svg,webp,png,jpeg,manifest}");
   eleventyConfig.addWatchTarget("content/**/*.csv");
 
-  // App plugins
-  eleventyConfig.addPlugin(pluginImages);
-
-  eleventyConfig.addPlugin(pluginLit, {
-    componentModules: [
-      "_components/my-hero.js",
-      "_components/my-nav.js",
-      "_components/my-preview.js",
-      "_components/my-section.js",
-      "_components/my-page.js",
-      "_components/my-product.js",
-      "_components/my-button.js"
-    ]
-  });
-
-  eleventyConfig.on("afterBuild", () => {
-    return esbuild.build({
-      entryPoints: [
-        "node_modules/@lit-labs/ssr-client/lit-element-hydrate-support.js"
-      ],
-      bundle: true,
-      outfile:
-        "_site/vendor/@lit-labs/ssr-client/lit-element-hydrate-support.js"
+  eleventyConfig
+    .on("afterBuild", () => {
+      return esbuild.build({
+        entryPoints: [
+          "node_modules/@lit-labs/ssr-client/lit-element-hydrate-support.js"
+        ],
+        bundle: true,
+        outfile:
+          "_site/vendor/@lit-labs/ssr-client/lit-element-hydrate-support.js"
+      });
+    })
+    .on("eleventy.after", async () => {
+      if (ENVIRONMENT === "development") {
+        await exec("npm run test:lint:quick", (error, stdout, stderr) => {
+          console.log(stdout);
+          console.error(stderr);
+        });
+      }
     });
-  });
 
   eleventyConfig.on("afterBuild", () => {
     return esbuild.build({
@@ -71,19 +74,24 @@ export default async (eleventyConfig) => {
 
   eleventyConfig.addWatchTarget("_components/**/*.js");
 
+  // App plugins
+  eleventyConfig.addPlugin(pluginImages);
+  eleventyConfig.addPlugin(pluginLit, {
+    componentModules: [
+      "_components/my-hero.js",
+      "_components/my-nav.js",
+      "_components/my-preview.js",
+      "_components/my-section.js",
+      "_components/my-page.js",
+      "_components/my-product.js",
+      "_components/my-button.js"
+    ]
+  });
   eleventyConfig.addPlugin(pluginSitemap, {
     sitemap: {
       hostname: metadata.url
     }
   });
-  eleventyConfig.addCollection("canonical", (collectionApi) => {
-    return collectionApi
-      .getAll()
-      .filter((page) => !page.data.tags || !page.data.tags.includes("drafts"))
-      .filter((page) => page.data.redirectTo === undefined);
-  });
-
-  eleventyConfig.addPlugin(pluginFavicons);
   eleventyConfig.addPlugin(pluginSEO, {
     title: metadata.title,
     description: metadata.description,
@@ -96,12 +104,18 @@ export default async (eleventyConfig) => {
     }
   });
   eleventyConfig.addPlugin(pluginGoogleFonts);
-
   eleventyConfig.addPlugin(pluginRss);
   eleventyConfig.addCollection("publishedPosts", (collectionApi) => {
     return collectionApi
       .getFilteredByTags("posts")
       .filter((post) => !post.data.tags.includes("drafts"));
+  });
+
+  eleventyConfig.addCollection("canonical", (collectionApi) => {
+    return collectionApi
+      .getAll()
+      .filter((page) => !page.data.tags || !page.data.tags.includes("drafts"))
+      .filter((page) => page.data.redirectTo === undefined);
   });
 
   eleventyConfig.addPlugin(EleventyHtmlBasePlugin);
@@ -126,7 +140,7 @@ export default async (eleventyConfig) => {
     );
   });
 
-  eleventyConfig.addPassthroughCopy("content/**/*.{jpg,png}");
+  eleventyConfig.addPassthroughCopy("content/**/*.{jpg,png,webp}");
 
   eleventyConfig.addFilter("readableDate", (dateObj, format, zone) => {
     return DateTime.fromJSDate(dateObj, { zone: zone || "utc" }).toFormat(
@@ -168,6 +182,10 @@ export default async (eleventyConfig) => {
   });
 
   eleventyConfig.addPassthroughCopy({ "./robots.txt": "./robots.txt" });
+
+  eleventyConfig.setServerOptions({
+    domDiff: false
+  });
 
   return {
     templateFormats: ["md", "njk", "html", "liquid"],

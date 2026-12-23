@@ -6,6 +6,8 @@
   --background-color: black;
 
   --text-color: white;
+  --accent-color: red;
+  --muted-color: #a8a8a8;
 
   --content-max-width: 740px;
   --content-subtitle-max-width: 200px;
@@ -79,7 +81,7 @@ nav {
 }
 
 footer {
-  color: gray;
+  color: var(--muted-color);
   text-align: center;
   margin-bottom: 3.5em;
 }
@@ -106,6 +108,7 @@ p:last-child {
 main > my-hero,
 main > my-section {
   max-width: calc(var(--content-max-width) + var(--content-subtitle-max-width));
+  margin-bottom: 7rem;
 }
 
 .previews {
@@ -115,7 +118,6 @@ main > my-section {
   gap: var(--fluid-gap);
   padding: 0;
   margin: 0;
-  margin-bottom: 7rem;
 }
 
 ul.previews {
@@ -128,19 +130,20 @@ ul.previews {
   padding: 0;
 }
 
-#post .previews a {
-  background-image: none;
-}
-
-#post .previews a:hover {
-  background-color: transparent;
-}
-
 my-preview {
   display: inline-block;
   width: 100%;
   height: 100%;
   aspect-ratio: 1;
+  transition:
+    filter 0.2s ease,
+    transform 0.2s ease;
+}
+
+.previews a:hover my-preview,
+.previews a:focus my-preview {
+  filter: brightness(1.15);
+  transform: scale(1.02);
 }
 
 section.small {
@@ -156,13 +159,6 @@ ol {
   padding-left: 2em;
 }
 
-#post ol ol,
-#post ul ul,
-#post ul ol,
-#post ol ul {
-  margin-bottom: 0;
-}
-
 input {
   font-family: var(--font-family);
   font-size: 1.2rem;
@@ -172,67 +168,13 @@ input {
   margin-right: 0.5em;
 }
 
-#flawed-potion-illustration.illustration {
-  max-width: 150px;
-}
-
-#magi-illustration.illustration {
-  max-width: 200px;
-}
-
-#bailiff-illustration.illustration {
-  max-width: 350px;
-}
-
-#fey-exile-illustration.illustration,
-#grim-folk-illustration.illustration,
-#fey-illustration.illustration,
-#nights-watchmen-illustration.illustration,
-#example-npc-block.illustration,
-#inspiration-illustration.illustration {
-  max-width: 300px;
-}
-
-.content #city-illustration.illustration {
-  max-width: 300px;
-}
-
-img[src*="infantry.png"].background,
-img[src*="grim-folk.jpg"].background {
-  height: 640px;
-  width: auto;
-}
-
-img[src*="npc-block-v4.png"] {
-  max-width: 300px;
-}
-
-img[src*="npc-block-v4-header.png"],
-img[src*="npc-block-v4-description.png"],
-img[src*="npc-block-v4-characteristics.png"],
-img[src*="npc-block-v4-secrets.png"],
-img[src*="npc-block-v4-activities.png"],
-img.medium {
-  max-width: 400px;
-}
-
-#mailing-list {
-  display: flex;
-  width: 100%;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin: 0;
-  padding: 0;
-}
-
 span.product {
   font-style: italic;
-  color: red;
+  color: var(--accent-color);
 }
 
 span.title {
-  color: red;
+  color: var(--accent-color);
   font-variant: small-caps;
 }
 

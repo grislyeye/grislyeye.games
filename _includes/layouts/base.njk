@@ -4,11 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    {% if tags and not 'drafts' in tags %}
-      {% seo "" %}
-    {% elif not tags %}
-      {% seo "" %}
-    {% endif %}
+    {% seo "" %}
 
     <meta name="description" content="{{ description or metadata.description }}">
     <meta name="fediverse:creator" content="@grislyeye@dice.camp">
@@ -40,6 +36,8 @@
       {% include "public/css/lists.css" %}
       {% include "public/css/tables.css" %}
       {% include "public/css/legal.css" %}
+      {% include "public/css/beta.css" %}
+      {% include "public/css/custom.css" %}
     {% endcss %}
 
     <link rel="stylesheet" href="{% getBundleFileUrl "css" %}">
@@ -58,7 +56,12 @@
       }
     </script>
 
-    {% favicons './public/images/logo.svg' %}
+    <link rel="icon" type="image/png" href="/images/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/images/favicon.svg" />
+    <link rel="shortcut icon" href="/images/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="The Grisly Eye" />
+    <link rel="manifest" href="/site.webmanifest" />
 
     <meta name="theme-color" content="#000000">
 
@@ -72,14 +75,14 @@
       <script type="module" src="/vendor/vellum-monster/dist/vellum-monster.js"></script>
     {% endif %}
 
-    {% if randomisers %}
+    {% if randomizers %}
       <script type="module" src="/vendor/vellum-dice/vellum-dice.js"></script>
       <script type="module" src="/vendor/vellum-random-table/vellum-random-table.js"></script>
     {% endif %}
 
-    {% eleventyGoogleFonts 'https://fonts.googleapis.com/css2?family=Alegreya+Sans&family=Alegreya:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&family=Andada+Pro:wght@400;700&display=swap' %}
+    {% eleventyGoogleFonts 'https://fonts.googleapis.com/css2?family=Alegreya+Sans&family=Alegreya:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&family=Andada+Pro:wght@400;700&family=IBM+Plex+Mono:wght@400;700&display=swap' %}
 
-    <link href="mailto:ric@grislyeye.com" rel="me">
+    <link href="mailto:ric@grislyeye.games" rel="me">
   </head>
 
   <body dsd-pending>
@@ -92,7 +95,7 @@
 
     <nav>
       <my-nav
-        bluesky="https://bsky.app/profile/grislyeye.com"
+        bluesky="https://bsky.app/profile/grislyeye.games"
         email="/mailing-list/"
         mastodon="https://dice.camp/@grislyeye"
         rss="/rss.xml"
@@ -112,6 +115,8 @@
         Website version {{ pkg.version }} &copy; 2016-2026 Grisly Eye Games. The Grisly Eye symbol was designed by Freepik. Some links contain affiliate codes to help cover hosting costs and fund my work.
       </p>
     </footer>
+
+    {% include 'rootring.njk' %}
 
     <script type="module">
       (async () => {

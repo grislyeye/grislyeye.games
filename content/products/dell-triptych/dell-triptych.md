@@ -11,7 +11,7 @@ layout: layouts/post.njk
 
 <span class="product">_The Dell Triptych_</span> is a retro [Mage: The Ascension](https://whitewolf.fandom.com/wiki/Mage:_The_Ascension) campaign of suburban magic, set in 90s London.
 
-### Where the fuck is Adam?
+**Where the fuck is Adam?**
 
 Reality is beginning to unravel in Perivale. Friends are going missing and strange beings prowl the streets. Can your clique of teenage dirtbags and outcast mages get their shit together before chaos is unleashed?
 
@@ -24,7 +24,7 @@ The characters are a cabal of teenage orphans who find themselves caught up in t
 - Details on how to play orphan mages, with example templates.
 - A glimpse of Awakened London and its mage factions.
 
-### Why the 90s?
+**Why the 90s?**
 
 As a late Gen-X kid, I never got to run that perfect _Mage_ campaign. This is my attempt to recapture that feverish period of my life, in all its grunge and toxic angst.
 

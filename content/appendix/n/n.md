@@ -15,7 +15,7 @@ I'd really like to see this become a bit of a convention, so please add an `/app
 
 <section class="two-column">
 
-### Fiction
+## Fiction
 
 - _The Blade Itself_ (2006) by Joe Abercrombie
 - _Blood Music_ (1985) by Greg Bear
@@ -39,7 +39,7 @@ I'd really like to see this become a bit of a convention, so please add an `/app
 - _Wyrd Sisters_ (1988) by Terry Pratchett
 - _The Years of Rice and Salt_ (2002) by Kim Stanley Robinson
 
-### Roleplaying Games
+## Roleplaying Games
 
 - _Advanced Dungeons & Dragons 2nd Edition_ (1989, 1st printing) by David Cook
 - _Amber Diceless Role-Playing_ (1991) by Erick Wujcik
@@ -58,21 +58,21 @@ I'd really like to see this become a bit of a convention, so please add an `/app
 - _Werewolf: The Apocalypse_ (1992)
 - _Wraith: The Oblivion_ (1994)
 
-### Games
+## Games
 
 - _Baldur's Gate_ (1998)
 - _Darkest Dungeons_ (2016)
 - _Elder Scrolls III: Morrowind_ (2002)
 - _Skool Daze_ (1984)
 
-### Graphic Novels
+## Graphic Novels
 
 - _The Books of Magic, Volume 1: Bindings_ (1995) by John Key Reiber
 - _Ghost World_ (1998) by Daniel Clowes
 - _Hellblazer_ (from 1992)
 - _The Invisibles_ (from 1994)
 
-### Television
+## Television
 
 - _Alexie Sayle's Stuff_
 - _Blackadder_
@@ -80,7 +80,7 @@ I'd really like to see this become a bit of a convention, so please add an `/app
 - _Lost_
 - _The Prisoner_ (1967)
 
-### Film
+## Film
 
 - _Akira_ (2015)
 - _Alien_ (1979)

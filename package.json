@@ -1,17 +1,62 @@
 {
-  "name": "grislyeye.com",
-  "version": "3.33.0",
+  "name": "grislyeye.games",
+  "version": "3.39.0",
   "type": "module",
+  "author": {
+    "name": "Ric Wood",
+    "email": "ric@grislyeye.games",
+    "url": "https://grislyeye.games/"
+  },
+  "engines": {
+    "node": ">=25.0.0"
+  },
+  "dependencies": {
+    "lit": "^3.3.3",
+    "skeleton-css": "^2.0.4",
+    "vellum-dice": "^0.3.0",
+    "vellum-monster": "^1.3.2",
+    "vellum-random-table": "^1.2.1"
+  },
+  "devDependencies": {
+    "@11ty/eleventy-plugin-bundle": "^3.0.7",
+    "@11ty/eleventy": "^3.1.8",
+    "@11ty/eleventy-fetch": "^6.0.1",
+    "@11ty/eleventy-img": "^7.1.1",
+    "@11ty/eleventy-plugin-rss": "^3.1.0",
+    "@eslint/eslintrc": "^3.3.7",
+    "@eslint/js": "^10.0.1",
+    "@lit-labs/eleventy-plugin-lit": "^1.0.6",
+    "@mdit/plugin-alert": "^2.2.0",
+    "@quasibit/eleventy-plugin-sitemap": "^2.2.0",
+    "@types/node": "^26.6.11",
+    "@webcomponents/template-shadowroot": "^0.2.1",
+    "eleventy-google-fonts": "^0.1.0",
+    "eleventy-plugin-seo": "^0.5.2",
+    "esbuild": "^0.28.2",
+    "eslint": "^10.16.0",
+    "eslint-plugin-lit": "^2.4.0",
+    "eslint-plugin-wc": "^3.1.1",
+    "linkinator": "^8.1.0",
+    "luxon": "^3.7.2",
+    "markdown-it-anchor": "^10.1.0",
+    "papaparse": "^5.7.1",
+    "plop": "^4.0.5",
+    "prettier": "3.10.2",
+    "rimraf": "^6.1.4",
+    "stylelint": "^18.2.0",
+    "stylelint-config-standard": "^41.1.0"
+  },
   "scripts": {
     "build": "npx @11ty/eleventy",
     "clean": "rimraf _site",
-    "start": "npx @11ty/eleventy --serve --quiet",
+    "start": "npx @11ty/eleventy --serve --quiet --incremental",
     "debug": "DEBUG=Eleventy* npx @11ty/eleventy",
-    "debug:start": "DEBUG=Eleventy* npx @11ty/eleventy --serve --quiet",
+    "debug:start": "DEBUG=Eleventy* npx @11ty/eleventy --serve --quiet --incremental",
     "benchmark": "DEBUG=Eleventy:Benchmark* npx @11ty/eleventy",
     "test": "npm run test:lint && npm run test:links",
     "test:pr": "npm run test:lint && npm run test:links:soft",
     "test:lint": "prettier . --check && eslint --ext .js . && stylelint public/css/*.css",
+    "test:lint:quick": "prettier --cache . --check && eslint --cache --ext .js . && stylelint --cache public/css/*.css",
     "test:lint:fix": "prettier . --write",
     "test:links": "npx linkinator ./_site --retry --concurrency 1 --recurse --check-css --check-fragments --verbosity error --skip '(.*\\.reddit\\.com)'",
     "test:links:soft": "npx linkinator ./_site --status-code '404:warn' --retry --concurrency 1 --recurse --check-css --check-fragments --verbosity error --skip '(.*\\.reddit\\.com)'",
@@ -19,43 +64,9 @@
     "product:new": "plop product",
     "review:new": "plop review"
   },
-  "author": {
-    "name": "Ric Wood",
-    "email": "ric@grislyeye.com",
-    "url": "https://grislyeye.com/"
-  },
-  "dependencies": {
-    "@11ty/eleventy-fetch": "^5.1.1",
-    "eleventy-google-fonts": "^0.1.0",
-    "lit": "^3.3.2",
-    "skeleton-css": "^2.0.4",
-    "vellum-dice": "^0.3.0",
-    "vellum-monster": "^1.3.2",
-    "vellum-random-table": "^1.2.0"
-  },
-  "devDependencies": {
-    "@11ty/eleventy": "^3.1.2",
-    "@11ty/eleventy-img": "^6.0.4",
-    "@11ty/eleventy-plugin-bundle": "^3.0.7",
-    "@11ty/eleventy-plugin-rss": "^2.0.4",
-    "@lit-labs/eleventy-plugin-lit": "^1.0.6",
-    "@quasibit/eleventy-plugin-sitemap": "^2.2.0",
-    "@types/node": "^25.2.0",
-    "@webcomponents/template-shadowroot": "^0.2.1",
-    "eleventy-plugin-gen-favicons": "^1.1.3",
-    "eleventy-plugin-seo": "^0.5.2",
-    "esbuild": "^0.27.2",
-    "eslint": "^9.39.2",
-    "eslint-plugin-lit": "^2.1.1",
-    "eslint-plugin-wc": "^3.0.2",
-    "linkinator": "^7.5.3",
-    "luxon": "^3.7.2",
-    "markdown-it-anchor": "^9.2.0",
-    "markdown-it-eleventy-img": "^0.10.2",
-    "papaparse": "^5.5.3",
-    "plop": "^4.0.5",
-    "prettier": "3.8.1",
-    "stylelint": "^17.1.0",
-    "stylelint-config-standard": "^40.0.0"
+  "allowScripts": {
+    "esbuild": false,
+    "fsevents": false,
+    "sharp": false
   }
 }
