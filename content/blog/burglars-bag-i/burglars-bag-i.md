@@ -28,3 +28,19 @@ backpack:
 ```litm-trope
 title: Filthy Peasant
 ```
+
+## Theme Kits
+
+```litm-theme-kit
+title: Geezer
+powers:
+  - experienced
+  - the long view
+  - frail
+  - old
+weaknesses:
+  -  forgetful
+  - grumpy
+  - slow
+quest: "There's still one more adventure left in me."
+```

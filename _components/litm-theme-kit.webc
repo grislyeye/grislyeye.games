@@ -1,0 +1,76 @@
+<style webc:scoped>
+  :host {
+    padding: 5px;
+    float: left;
+    width: 50%;
+  }
+
+  #component vellum-stat-block {
+    font-size: 14pt;
+  }
+
+  #component vellum-stat-block p {
+    margin: 0;
+  }
+
+  @media (width < 800px) {
+    :host {
+      float: none;
+    }
+  }
+
+  span.power.tag,
+  p.power.tag,
+  #component h1 {
+    background-image: linear-gradient(
+      to top,
+      hsl(61, 100%, 18%) 0%,
+      hsl(61, 100%, 18%) 20%,
+      transparent 80%,
+      transparent 100%
+    );
+  }
+
+  span.weakness.tag,
+  p.weakness.tag {
+    background-image: linear-gradient(
+      to top,
+      #965a00 0%,
+      #965a00  20%,
+      transparent 80%,
+      transparent 100%
+    );
+  }
+</style>
+
+<script type="module" src="/vendor/vellum-monster/dist/vellum-monster.js"></script>
+
+<div id="component">
+  <vellum-stat-block
+    class="theme stat-block"
+    :name="title"
+  >
+    <ul webc:if="core">
+      <li webc:for="kit of core.split(',')" @text="kit"></li>
+    </ul>
+
+    <section webc:if="powers">
+      <p>
+        <span webc:for="power of powers.split(',')"><span class="power tag" @text="power"></span>, </span>
+      </p>
+    </section>
+
+    <vellum-stat-block-divider></vellum-stat-block-divider>
+
+    <section webc:if="weaknesses">
+      <p>
+        <span webc:for="weakness of weaknesses.split(',')"><span class="weakness tag" @text="weakness"></span>, </span>
+      </p>
+    </section>
+
+    <vellum-stat-block-divider></vellum-stat-block-divider>
+
+    <p class="quest" @text="quest"></p>
+
+  </vellum-stat-block>
+</div>
