@@ -7,6 +7,12 @@ function isCustomElementCodeBlack(token) {
 
 const webc = new WebC();
 
+async function compileComponent(component) {
+  webc.setContent(component);
+  const { html } = await webc.compile();
+  return html;
+}
+
 export default function extension(config) {
   config(webc);
 
@@ -27,11 +33,4 @@ export default function extension(config) {
       token.text = html;
     }
   };
-}
-
-async function compileComponent(component) {
-  console.log(component);
-  webc.setContent(component);
-  const { html } = await webc.compile();
-  return html;
 }
