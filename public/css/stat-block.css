@@ -48,23 +48,6 @@ vellum-stat-block h2 {
   right: 0;
 }
 
-.stat-block-left {
-  position: relative;
-}
-
-.stat-block-left img.background {
-  width: 100%;
-  max-width: 500px;
-  z-index: -1;
-  position: relative;
-}
-
-.stat-block-left vellum-monster {
-  position: absolute;
-  top: 0;
-  left: 0;
-}
-
 @media (width < 800px) {
   .stat-block {
     position: static;
@@ -78,15 +61,4 @@ vellum-stat-block h2 {
     position: static;
   }
 
-  .stat-block-left {
-    position: static;
-  }
-
-  .stat-block-left img.background {
-    display: none;
-  }
-
-  .stat-block-left vellum-monster {
-    position: static;
-  }
 }
