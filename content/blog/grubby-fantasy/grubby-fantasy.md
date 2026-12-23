@@ -11,7 +11,7 @@ image: /blog/grubby-fantasy/grubby-folk.png
 >
 > – **Open Box X-tra, White Dwarf 87** by the WFRP Design Team, 1987
 
-![A pair of scoundrels.](grubby-folk.png)
+![A pair of scoundrels](grubby-folk.png "A pair of scoundrels")
 
 The term grubby fantasy was coined by the _Warhammer Fantasy Roleplay_ design team in the 1980s. It describes the sometimes picaresque and somewhat dark world of Warhammer. Since then, the setting has evolved into grimdark but, beneath it all, the grubbiness still lurks. It's relevant to a distinctly British style of play that I love.
 
