@@ -35,7 +35,8 @@ export default async (eleventyConfig) => {
   );
 
   eleventyConfig.addExtension("md", {
-    compile: (inputContent) => () => marked.parse(inputContent)
+    compile: async (inputContent) => async () =>
+      await marked.parse(inputContent)
   });
 
   eleventyConfig.addPassthroughCopy({
