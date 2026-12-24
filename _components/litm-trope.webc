@@ -1,0 +1,51 @@
+<style webc:scoped>
+  :host {
+    padding: 5px;
+    float: left;
+    width: 50%;
+  }
+
+  #component vellum-stat-block {
+    font-size: 14pt;
+  }
+
+  #component vellum-stat-block p {
+    margin: 0;
+  }
+
+  @media (width < 800px) {
+    :host {
+      float: none;
+    }
+  }
+</style>
+
+<script type="module" src="/vendor/vellum-monster/dist/vellum-monster.js"></script>
+
+<div id="component">
+  <vellum-stat-block
+    class="trope stat-block"
+    :name="title"
+  >
+
+    <p @text="content"></p>
+
+    <vellum-stat-block-section name="Theme Kits" webc:if="core && optional">
+
+      <ul webc:if="core">
+        <li webc:for="kit of core.split(',')" @text="kit"></li>
+      </ul>
+
+      <section webc:if="optional">
+        <p>Choose one:</p>
+
+        <ul>
+          <li webc:for="kit of optional.split(',')" @text="kit"></li>
+        </ul>
+      </section>
+
+      <p webc:if="backpack">Backpack: <span @text="backpack"></span></p>
+    </vellum-stat-block-section>
+
+  </vellum-stat-block>
+</div>

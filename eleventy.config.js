@@ -1,8 +1,11 @@
 import { DateTime } from "luxon";
 import esbuild from "esbuild";
 
-import markdownItAnchor from "markdown-it-anchor";
-import { alert } from "@mdit/plugin-alert";
+import eleventyMarked from "./_lib/11ty-marked-plugin.js";
+import markedExtendedAlert from "@fsegurai/marked-extended-alert";
+import { gfmHeadingId } from "marked-gfm-heading-id";
+import markedWebcCodeBlock from "./_lib/webc-code-block-marked.js";
+
 import pluginRss from "@11ty/eleventy-plugin-rss";
 import pluginBundle from "@11ty/eleventy-plugin-bundle";
 import { EleventyHtmlBasePlugin } from "@11ty/eleventy";
@@ -23,19 +26,20 @@ import metadata from "./_data/metadata.js";
 const ENVIRONMENT = process.env.BUILD_ENVIRONMENT;
 
 export default async (eleventyConfig) => {
-  eleventyConfig.amendLibrary("md", (mdLib) => {
-    mdLib.use(markdownItAnchor, {
-      permalink: markdownItAnchor.permalink.headerLink(),
-      level: [1, 2, 3, 4],
-      slugify: eleventyConfig.getFilter("slugify")
-    });
-
-    mdLib.use(alert, {
-      titleRenderer: () => "",
-      openRenderer: () => "<aside>",
-      closeRenderer: () => "</aside>"
-    });
-  });
+  eleventyConfig.addPlugin(
+    eleventyMarked((marked) => {
+      marked.use(markedExtendedAlert({ template: `<aside>{content}</aside>` }));
+      marked.use(gfmHeadingId());
+      marked.use(
+        markedWebcCodeBlock((webc) => {
+          webc.defineComponents("_components/**/*.webc");
+          webc.setHelper("capitalizeFirstLetter", (text) => {
+            return text.charAt(0).toUpperCase() + text.slice(1);
+          });
+        })
+      );
+    })
+  );
 
   eleventyConfig.addPassthroughCopy({
     "./public/": "/"
@@ -73,6 +77,7 @@ export default async (eleventyConfig) => {
   });
 
   eleventyConfig.addWatchTarget("_components/**/*.js");
+  eleventyConfig.addWatchTarget("_components/**/*.webc");
 
   // App plugins
   eleventyConfig.addPlugin(pluginImages);

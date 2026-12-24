@@ -12,6 +12,7 @@
       {
         "ignoreTypes": [
           "vellum-monster",
+          "vellum-stat-block",
           "my-preview",
           "my-hero",
           "my-section",

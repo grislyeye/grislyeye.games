@@ -1,0 +1,124 @@
+<style webc:scoped>
+  :host {
+    display: block;
+    float: left;
+    width: 50%;
+  }
+
+
+  @media (width < 800px) {
+    :host {
+      float: none;
+      width: 400px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+  }
+
+  #component vellum-stat-block {
+    text-align: center;
+    font-size: 14pt;
+    line-height: 1;
+  }
+
+  #component vellum-stat-block p {
+    margin: 0;
+  }
+
+  #component header {
+    width: 100%;
+    height: 2em;
+    padding-top: 3px;
+    padding-bottom: 0;
+    margin-bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: black;
+    background-color: white;
+  }
+
+  #component header span {
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+  }
+
+   #component .origin {
+    font-size: 1.5em;
+  }
+
+  #component .adventure,
+  #component .greatness {
+    color: transparent;
+    text-shadow: 0 0 0 black;
+  }
+
+   #component .quest {
+    font-style: italic;
+  }
+
+  span.power.tag,
+  p.power.tag {
+    background-image: linear-gradient(
+      to top,
+      hsl(61, 100%, 18%) 0%,
+      hsl(61, 100%, 18%) 20%,
+      transparent 80%,
+      transparent 100%
+    );
+  }
+
+  span.weakness.tag,
+  p.weakness.tag {
+    background-image: linear-gradient(
+      to top,
+      #965a00 0%,
+      #965a00  20%,
+      transparent 80%,
+      transparent 100%
+    );
+  }
+</style>
+
+<script type="module" src="/vendor/vellum-monster/dist/vellum-monster.js"></script>
+
+<div id="component">
+  <header>
+    <span class="type" @html="capitalizeFirstLetter(type)"></span>
+    <span class="origin might" webc:if="might == 'origin'">&#10087;</span>
+    <span class="adventure might" webc:if="might == 'adventure'">⚔️</span>
+    <span class="greatness might" webc:if="might == 'greatness'">&#x1f451;</span>
+  </header>
+
+  <vellum-stat-block
+    class="theme stat-block"
+    :name="title"
+  >
+    <ul webc:if="core">
+      <li webc:for="kit of core.split(',')" @text="kit"></li>
+    </ul>
+
+    <section webc:if="powers">
+      <p>
+        <span webc:for="power of powers.split(',')">
+          <span class="power tag" @text="power"></span>,
+        </span>
+      </p>
+    </section>
+
+    <vellum-stat-block-divider></vellum-stat-block-divider>
+
+    <section webc:if="weaknesses">
+      <p>
+        <span webc:for="weakness of weaknesses.split(',')">
+          <span class="weakness tag" @text="weakness"></span>,
+        </span>
+      </p>
+    </section>
+
+    <vellum-stat-block-divider></vellum-stat-block-divider>
+
+    <p class="quest" @text="quest"></p>
+
+  </vellum-stat-block>
+</div>
