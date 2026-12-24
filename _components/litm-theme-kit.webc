@@ -6,7 +6,9 @@
   }
 
   #component vellum-stat-block {
+    text-align: center;
     font-size: 14pt;
+    line-height: 1;
   }
 
   #component vellum-stat-block p {
