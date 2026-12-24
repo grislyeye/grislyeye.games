@@ -41,15 +41,8 @@
     font-style: italic;
   }
 
-  @media (width < 800px) {
-    :host {
-      float: none;
-    }
-  }
-
   span.power.tag,
-  p.power.tag,
-  #component h1 {
+  p.power.tag {
     background-image: linear-gradient(
       to top,
       hsl(61, 100%, 18%) 0%,
@@ -89,7 +82,9 @@
 
     <section webc:if="powers">
       <p>
-        <span webc:for="power of powers.split(',')"><span class="power tag" @text="power"></span>, </span>
+        <span webc:for="power of powers.split(',')">
+          <span class="power tag" @text="power"></span>,
+        </span>
       </p>
     </section>
 
@@ -97,7 +92,9 @@
 
     <section webc:if="weaknesses">
       <p>
-        <span webc:for="weakness of weaknesses.split(',')"><span class="weakness tag" @text="weakness"></span>, </span>
+        <span webc:for="weakness of weaknesses.split(',')">
+          <span class="weakness tag" @text="weakness"></span>,
+        </span>
       </p>
     </section>
 
