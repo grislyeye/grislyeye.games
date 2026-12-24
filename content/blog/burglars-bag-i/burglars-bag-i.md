@@ -36,13 +36,12 @@ title: Geezer
 type: circumstance
 might: origin
 powers:
-  - experienced
+  - experience
   - the long view
-  - frail
-  - old
 weaknesses:
-  -  forgetful
-  - grumpy
-  - slow
-quest: "There's still one more adventure left in me."
+  - forgetful
+  - bah!
+  - frail
+  - these old bones
+quest: "There's one last adventure left in me."
 ```
