@@ -55,6 +55,7 @@ nav,
 footer {
   max-width: var(--content-max-width);
   margin: 0 auto;
+  clear: both;
 }
 
 main > header {

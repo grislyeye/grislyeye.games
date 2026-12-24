@@ -1,8 +1,18 @@
 <style webc:scoped>
   :host {
-    padding: 5px;
+    display: block;
     float: left;
     width: 50%;
+  }
+
+
+  @media (width < 800px) {
+    :host {
+      float: none;
+      width: 400px;
+      margin-left: auto;
+      margin-right: auto;
+    }
   }
 
   #component vellum-stat-block {
