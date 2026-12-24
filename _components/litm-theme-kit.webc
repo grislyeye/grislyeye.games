@@ -37,6 +37,7 @@
     font-size: 1.5em;
   }
 
+  #component .adventure,
   #component .greatness {
     color: transparent;
     text-shadow: 0 0 0 black;
@@ -75,7 +76,7 @@
   <header>
     <span class="type" @html="capitalizeFirstLetter(type)"></span>
     <span class="origin might" webc:if="might == 'origin'">&#10087;</span>
-    <span class="adventure might" webc:if="might == 'adventure'">&#9876;</span>
+    <span class="adventure might" webc:if="might == 'adventure'">⚔️</span>
     <span class="greatness might" webc:if="might == 'greatness'">&#x1f451;</span>
   </header>
 
