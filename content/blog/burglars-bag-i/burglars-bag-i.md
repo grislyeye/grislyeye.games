@@ -33,6 +33,8 @@ title: Filthy Peasant
 
 ```litm-theme-kit
 title: Geezer
+type: circumstance
+might: origin
 powers:
   - experienced
   - the long view

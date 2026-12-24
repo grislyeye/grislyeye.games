@@ -33,6 +33,9 @@ export default async (eleventyConfig) => {
       marked.use(
         markedWebcCodeBlock((webc) => {
           webc.defineComponents("_components/**/*.webc");
+          webc.setHelper("capitalizeFirstLetter", (text) => {
+            return text.charAt(0).toUpperCase() + text.slice(1);
+          });
         })
       );
     })
