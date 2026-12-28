@@ -13,10 +13,10 @@ image: /blog/grubby-fantasy/grubby-folk.png
 
 ![A pair of scoundrels](grubby-folk.png "Illustration of a pair of scoundrels from Warhammer Fantasy Roleplay 1st Edition (1986)")
 
-The term grubby fantasy was coined by the _Warhammer Fantasy Roleplay_ design team in the 1980s. It describes the sometimes picaresque and somewhat dark world of Warhammer. Since then, the setting has evolved into grimdark but, beneath it all, the grubbiness still lurks. It's relevant to a distinctly British style of play that I love.
+The term grubby fantasy was coined by the _Warhammer Fantasy Roleplay_ design team in the 1980s. It describes the sometimes picaresque and corrupt world of the Old World. Since then, the setting has evolved into grimdark but, beneath it all, the grubbiness still lurks.
 
-It's not gritty, so much as wretched. It's not dark, so much as farcical. It's fantasy, but for losers. A type of genre only a gloomy Brit could come up with. You know, _grubby_. A form of low fantasy idiomatic of the British Old-School (which is related to [Oldhammer](https://gamesworkshop.fandom.com/wiki/Oldhammer)) that includes themes like grey morality and social realism (and not a small amount of "toilet humour").
+Grubby fantasy is a form of low fantasy idiomatic of the British Old-School that includes themes like grey morality and social realism, and not a small amount of toilet humour. It's not gritty so much as wretched. It's not dark so much as farcical. It's fantasy but for losers. A type of genre only a gloomy Brit could come up with. You know, _grubby_. 
 
 Its other influences include Roald Dahl, Terry Pratchett, _The Hobbit_ (maybe not so much _The Lord of the Rings_), _Fighting Fantasy_, Cervantes, GCSE History and a fair share of Shakespearean bawdiness. I'll grudgingly include _Monty Python_ as well.
 
-For all its problems and clichés I can't shake it out of my system, so I'll define it here and remain obsessed.
+For all its problems and clichés I can't shake grubby fantasy out of my system. It's relevant to a distinctly British style of play that I love, so I'll define it here and remain obsessed.
