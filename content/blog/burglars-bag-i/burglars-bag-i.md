@@ -39,7 +39,7 @@ powers:
   - experience
   - the long view
 weaknesses:
-  - forgetful
+  - where did I put that?
   - bah!
   - frail
   - these old bones
