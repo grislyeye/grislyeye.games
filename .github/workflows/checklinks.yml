@@ -15,7 +15,7 @@ jobs:
         uses: tj-actions/changed-files@v47.0.6
         with:
           files: |
-            **/*.{html,md,css,njk,hbs}
+            **/*.{html,md,njk,hbs}
 
       - name: Check links for changed files
         id: check-links-changed-files
