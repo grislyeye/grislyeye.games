@@ -55,6 +55,7 @@ nav,
 footer {
   max-width: var(--content-max-width);
   margin: 0 auto;
+  clear: both;
 }
 
 main > header {
@@ -95,6 +96,7 @@ h2,
 h3,
 h4 {
   font-family: var(--title-font-family);
+  clear: both;
 }
 
 p {

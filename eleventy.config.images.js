@@ -1,6 +1,5 @@
 import path from "path";
 import eleventyImage from "@11ty/eleventy-img";
-import markdownIt from "markdown-it";
 
 export default async (eleventyConfig) => {
   function relativeToInputPath(inputPath, relativeFilePath) {
@@ -50,13 +49,4 @@ export default async (eleventyConfig) => {
 
     return metadata.webp[0].url;
   });
-
-  eleventyConfig.setLibrary(
-    "md",
-    markdownIt({
-      html: true,
-      breaks: true,
-      linkify: true
-    })
-  );
 };
